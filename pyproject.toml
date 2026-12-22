@@ -1,0 +1,21 @@
+[project]
+name = "thai2lu"
+version = "2.0.0"
+description = "โปรแกรมแปลงภาษาไทยเป็นภาษาลู"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "tltk==1.9.1",
+]
+
+[project.scripts]
+thai2lu = "thai2lu:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.17.8",
+]

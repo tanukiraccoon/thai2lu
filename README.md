@@ -11,8 +11,9 @@
 
 ```python
 from thai2lu import convert_to_lu
-result = convert_to_lu('ฝันดี')
-print(result) # Output: ['หลันฝุน','ลีดู']
+
+result = convert_to_lu("ฝันดี")
+print(result)  # Output: ['หลันฝุน','ลีดู']
 ```
 # Limitation
 
