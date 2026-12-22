@@ -4,7 +4,7 @@ import unittest
 
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "../src")))
 
-from thai2lu.ipa import ThaiIPA
+from ipa_transcriber import ThaiIPA
 
 IPA_CASES_1 = {
     "naːj1": "นาย",
@@ -131,7 +131,7 @@ class TestSpelling(unittest.TestCase):
 
     def test_ipa_conversion_set1(self):
         print("Running test: test_ipa_conversion_set1")
-        for case, expected in IPA_CASES_1:
+        for case, expected in IPA_CASES_1.items():
             ipa = ThaiIPA(case)
             self.assertEqual(ipa.spell(), expected)
 
