@@ -1,7 +1,7 @@
 # Thai2Lu 
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![Website](https://img.shields.io/website?url=https://lang.tanukiraccoon.com/thai2lu/)](https://lang.tanukiraccoon.com/thai2lu/)
+[![Website](https://img.shields.io/badge/website-up-brightgreen)](https://lang.tanukiraccoon.com/thai2lu/)
 [![GitHub issues](https://img.shields.io/github/issues/tanukiraccoon/thai2lu)](https://github.com/tanukiraccoon/thai2lu/issues)
 [![GitHub pull requests](https://img.shields.io/github/issues-pr/tanukiraccoon/thai2lu)](https://github.com/tanukiraccoon/thai2lu/pulls)
 
