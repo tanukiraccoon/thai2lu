@@ -164,10 +164,6 @@ TONES_MARK: dict[str, str] = {
 
 VOWELS: dict[str, VowelType] = {**SHORT_VOWELS, **LONG_VOWELS, **DIPHTHONGS}
 
-VOWELS_SORTED = sorted(VOWELS.keys(), key=len, reverse=True)
-
-INITIAL_CONSONANTS_SORTED = sorted(INITIAL_CONSONANTS.keys(), key=len, reverse=True)
-
 
 def build_pattern(items: dict) -> str:
     return "|".join(items.keys())
