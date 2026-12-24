@@ -1,4 +1,6 @@
-from ipa_transcriber import ThaiIPA, split_ipa
+from ipa_transcriber import ThaiIPA
+
+from .utils import split_ipa
 
 
 def generate_lu_first_syllable(obj: ThaiIPA) -> str:
